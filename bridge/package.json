@@ -18,7 +18,7 @@
     "imapflow": "2.2.1"
   },
   "devDependencies": {
-    "miniflare": "5.20260930.0-alpha",
+    "miniflare": "5.20261217.1",
     "wrangler": "4.146.0"
   },
   "private": true,
